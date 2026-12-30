@@ -19,4 +19,4 @@ btn.addEventListener('click', async () => {
   } catch (err) {
     display.innerHTML = 'Error Occur in API or Word not Found'
   }
-})
+});
