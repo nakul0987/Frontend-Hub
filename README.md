@@ -14,6 +14,7 @@ The goal is to build **20–25 standalone mini-systems** and connect them all th
 - [Dictionary API](./Dictionary%20API) — Search word meanings using an API
 - [Jokes Problem](./Jokes%20Problem) — Fetch and display random jokes
 - [Random Dog Pic](./Random%20Dog%20Pic) — Fetch and display random dog images
+- [LeetMetric](./LeetMetric) — Fetch and display information of Leetcode
 
 ## Roadmap
 - [ ] Build 20–25 total mini frontend systems
